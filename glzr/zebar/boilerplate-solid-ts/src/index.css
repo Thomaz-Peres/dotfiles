@@ -10,9 +10,10 @@
  }
 
  body {
-   color: rgb(255 255 255 / 90%);
+   /* color: rgb(255 255 255 / 90%); */
+   overflow: hidden;
    font-family: 'FiraCode Nerd Font', monospace;
-   font-size: 12px;
+   font-size: 10px;
  }
 
  html,

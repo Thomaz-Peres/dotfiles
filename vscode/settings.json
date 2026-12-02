@@ -180,7 +180,7 @@
     "terminal.integrated.fontFamily": "FiraCode Nerd Font",
     "terminal.integrated.profiles.windows": {
         "pwsh": {
-            "path": "C:\\Users\\thoma\\scoop\\apps\\pwsh\\current\\pwsh.exe",
+            "path": "{{USER}}\\scoop\\apps\\pwsh\\current\\pwsh.exe",
             "args": [],
             "icon": "terminal"
         },
@@ -275,11 +275,15 @@
 
     // Terraform
     "terraform.languageServer.enable": true,
+    "azureTerraform.survey": {
+        "surveyPromptDate": "2026-12-18T17:45:10.839Z",
+        "surveyPromptIgnoredCount": 6
+    },
 
     // Kubernetes - I don't remember when I use it
     "vs-kubernetes": {
-        "vscode-kubernetes.helm-path.windows": "{USER}\\.vs-kubernetes\\tools\\helm\\windows-amd64\\helm.exe",
-        "vscode-kubernetes.minikube-path.windows": "{USER}\\.vs-kubernetes\\tools\\minikube\\windows-amd64\\minikube.exe"
+        "vscode-kubernetes.helm-path.windows": "{{USER}}\\.vs-kubernetes\\tools\\helm\\windows-amd64\\helm.exe",
+        "vscode-kubernetes.minikube-path.windows": "{{USER}}\\.vs-kubernetes\\tools\\minikube\\windows-amd64\\minikube.exe"
     },
 
     // Rust
@@ -322,10 +326,9 @@
         "scminput": false
     },
     "chat.disableAIFeatures": false,
-    "chat.viewSessions.orientation": "stacked",
 
     // Remote - SSH
-    "remote.SSH.configFile": "{USER}\\.ssh\\config\\server-hosts",
+    "remote.SSH.configFile": "{{USER}}\\.ssh\\config\\server-hosts",
     "remote.SSH.remotePlatform": {
         "docker-services": "linux"
     },
@@ -346,7 +349,10 @@
     "files.eol": "\n",
     "workbench.diffEditorAssociations": {
         "*.md": "default"
-    }
+    },
+    "claudeCode.focusView": false,
+    "chat.persistentProgressVerbosity": "compact",
+    "chat.agentHost.remoteConnections": "githubEnvironment"
     // "security.workspace.trust.untrustedFiles": "open",
     // CTRL + SHIFT + . to activate/desactivate breadcrumbs
 }

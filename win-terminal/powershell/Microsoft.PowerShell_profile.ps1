@@ -25,16 +25,8 @@ function gcom($message) {
     git commit -m $message;
 };
 
-function gcoma($message) {
-    git commit -a -m $message;
-};
-
 function gpsh() {
     git push;
-};
-
-function grb($rebase_branch) {
-    git rebase origin/$rebase_branch;
 };
 
 function gdb($delete_branch) {
@@ -77,23 +69,23 @@ function ff($filename) {
     }
 };
 
-function reload {
+function rld {
     . $PROFILE;
     Write-Host "reloaded!" -ForegroundColor Green
 }
 
 function fetch {
     param($style = "default")
+    $default = "$HOME\scoop\apps\fastfetch\current\presets\$neofetch.jsonc"
     $cfg = "$HOME\.config\fastfetch\$style.jsonc"
-    if (Test-Path $cfg) { fastfetch --config $cfg } else { fastfetch }
+    if (Test-Path $cfg) { fastfetch --config $cfg } else { fastfetch --config $default }
 }
 
 oh-my-posh init pwsh --config "$env:POSH_THEMES_PATH\multiverse-neon.omp.json" | Invoke-Expression
 
 Set-Alias -Name k -Value kubectl
 Set-Alias -Name v -Value nvim
-Set-Alias -Name codei -Value 'code-insiders'
-Set-Alias -Name coden -Value 'code'
-Set-Alias -Name g -Value 'git'
+Set-Alias -Name code -Value code-insiders -Option AllScope
+Set-Alias -Name cat -Value bat -Option AllScope
 
 $Host.UI.RawUI.WindowTitle = "Terminal";
