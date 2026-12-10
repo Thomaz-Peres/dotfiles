@@ -1,0 +1,303 @@
+{
+    "buckets": [
+        {
+            "Name": "main",
+            "Source": "https://github.com/ScoopInstaller/Main.git",
+            "Updated": "2026-12-09T21:50:32-03:00",
+            "Manifests": 1742
+        },
+        {
+            "Name": "extras",
+            "Source": "https://github.com/ScoopInstaller/Extras",
+            "Updated": "2026-12-09T21:49:28-03:00",
+            "Manifests": 2482
+        },
+        {
+            "Name": "versions",
+            "Source": "https://github.com/ScoopInstaller/Versions",
+            "Updated": "2026-12-09T17:40:37-03:00",
+            "Manifests": 651
+        },
+        {
+            "Name": "nerd-fonts",
+            "Source": "https://github.com/matthewjberger/scoop-nerd-fonts",
+            "Updated": "2026-11-26T20:37:52-03:00",
+            "Manifests": 367
+        }
+    ],
+    "apps": [
+        {
+            "Name": "7zip",
+            "Version": "26.06",
+            "Source": "main",
+            "Updated": "2026-11-09T18:32:25.1649473-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "antigravity",
+            "Version": "2.39.0",
+            "Source": "extras",
+            "Updated": "2026-12-09T20:33:49.7025236-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "bat",
+            "Version": "0.27.0",
+            "Source": "main",
+            "Updated": "2026-11-28T17:33:16.8209852-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "clangd",
+            "Version": "23.1.0",
+            "Source": "main",
+            "Updated": "2026-10-16T14:15:20.04493-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "codex",
+            "Version": "0.175.0",
+            "Source": "main",
+            "Updated": "2026-12-09T20:33:55.6227459-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "dark",
+            "Version": "3.14.1",
+            "Source": "main",
+            "Updated": "2026-12-07T21:59:20.8885196-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "fastfetch",
+            "Version": "2.72.0",
+            "Source": "main",
+            "Updated": "2026-11-28T17:33:18.3590648-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "fd",
+            "Version": "10.5.2",
+            "Source": "main",
+            "Updated": "2026-11-09T18:32:35.4527423-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "FiraCode-NF",
+            "Version": "3.5.1",
+            "Source": "nerd-fonts",
+            "Updated": "2026-08-28T22:18:17.5661785-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "FiraCode-NF-Mono",
+            "Version": "3.5.1",
+            "Source": "nerd-fonts",
+            "Updated": "2026-08-28T22:18:18.4365173-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "Flow-Launcher",
+            "Version": "2.1.4",
+            "Source": "extras",
+            "Updated": "2026-10-23T16:39:03.9188196-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "fzf",
+            "Version": "0.75.0",
+            "Source": "main",
+            "Updated": "2026-11-11T11:19:05.3031778-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "gcc",
+            "Version": "15.2.0",
+            "Source": "main",
+            "Updated": "2026-05-10T23:37:25.3278522-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "go",
+            "Version": "1.27.5",
+            "Source": "main",
+            "Updated": "2026-12-09T20:34:27.2406592-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "innounp",
+            "Version": "2.72.0",
+            "Source": "main",
+            "Updated": "2026-12-07T22:14:43.014746-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "jq",
+            "Version": "1.8.2",
+            "Source": "main",
+            "Updated": "2026-09-21T15:06:12.330552-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "kubectl",
+            "Version": "1.37.4",
+            "Source": "main",
+            "Updated": "2026-12-09T20:34:34.6348453-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "lens",
+            "Version": "2026.11.261430-latest",
+            "Source": "extras",
+            "Updated": "2026-12-07T21:54:36.0253053-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "make",
+            "Version": "4.4.1",
+            "Source": "main",
+            "Updated": "2026-06-22T13:15:00.6982265-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "neovim",
+            "Version": "0.13.0",
+            "Source": "main",
+            "Updated": "2026-12-09T20:34:39.5481214-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "notion",
+            "Version": "7.46.1",
+            "Source": "extras",
+            "Updated": "2026-12-07T22:14:50.9752858-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "obsidian",
+            "Version": "1.15.1",
+            "Source": "extras",
+            "Updated": "2026-11-16T20:13:22.5696214-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "oh-my-posh",
+            "Version": "33.4.2",
+            "Source": "main",
+            "Updated": "2026-12-07T22:14:53.2467494-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "opencode2",
+            "Version": "2.5.0",
+            "Source": "versions",
+            "Updated": "2026-12-09T20:34:43.0763855-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "openssl",
+            "Version": "4.1.1",
+            "Source": "main",
+            "Updated": "2026-12-07T22:15:41.0657975-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "pnpm",
+            "Version": "12.28.0",
+            "Source": "main",
+            "Updated": "2026-12-07T22:15:45.1550035-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "powertoys",
+            "Version": "0.102.3290.0",
+            "Source": "extras",
+            "Updated": "2026-12-07T21:59:41.690172-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "pwsh",
+            "Version": "7.7.1",
+            "Source": "main",
+            "Updated": "2026-12-09T20:38:01.8163211-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "ripgrep",
+            "Version": "16.0.0",
+            "Source": "main",
+            "Updated": "2026-11-27T19:15:27.4271815-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "scoop-search",
+            "Version": "2.1.0",
+            "Source": "main",
+            "Updated": "2026-11-28T15:04:08.0097101-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "servicebusexplorer",
+            "Version": "6.3.1",
+            "Source": "extras",
+            "Updated": "2026-10-16T14:16:49.6019424-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "t3code",
+            "Version": "0.1.15",
+            "Source": "extras",
+            "Updated": "2026-12-09T20:34:52.4635941-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "terminal-icons",
+            "Version": "0.11.0",
+            "Source": "extras",
+            "Updated": "2026-11-28T15:19:20.4605539-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "terraform",
+            "Version": "1.17.3",
+            "Source": "main",
+            "Updated": "2026-12-07T22:15:58.2315152-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "unigetui",
+            "Version": "2027.1.0",
+            "Source": "extras",
+            "Updated": "2026-12-09T20:34:54.9643656-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "vcredist2022",
+            "Version": "14.52.37029.0",
+            "Source": "extras",
+            "Updated": "2026-12-07T22:00:59.4993848-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "windows-terminal",
+            "Version": "1.25.3131.0",
+            "Source": "extras",
+            "Updated": "2026-11-17T12:19:07.1124359-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "zed",
+            "Version": "1.32.0",
+            "Source": "extras",
+            "Updated": "2026-12-09T20:35:03.5732573-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "zoxide",
+            "Version": "0.11.0",
+            "Source": "main",
+            "Updated": "2026-12-07T22:16:10.9324252-03:00",
+            "Info": ""
+        }
+    ]
+}

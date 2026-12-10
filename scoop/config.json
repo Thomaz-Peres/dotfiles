@@ -1,0 +1,24 @@
+{
+  "last_update": "2026-12-10T00:44:24.1625551-03:00",
+  "scoop_repo": "https://github.com/ScoopInstaller/Scoop",
+  "scoop_branch": "master",
+  "virustotal_api_key": "",
+  "aria2-enabled": true,
+  "aria2-warning-enabled": false,
+  "aria2-split": 5,
+  "aria2-max-connection-per-server": 5,
+  "aria2-min-split-size": "5M",
+  // External 7zip (from path) will be used for archives extraction.
+  "use_external_7zip": true,
+  // Prefer lessmsi utility over native msiexec.
+  "use_lessmsi": true,
+  // Use SQLite database for caching. This is useful for speeding up 'scoop search' and 'scoop shim' commands.
+  "use_sqlite_cache": true,
+  // The 'current' version alias will not be used. Shims and shortcuts will point to specific version instead.
+  "no_junction": false,
+  "proxy": "none",
+  //   Enable searching for specific versions in git history when installing apps with version specifiers.
+  //       When enabled, Scoop will first search the bucket's git history for the exact version before falling back to autoupdate.
+  //       (Default is $true)
+  "use_git_history": true
+}

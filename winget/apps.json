@@ -1,0 +1,299 @@
+{
+    "$schema": "https://aka.ms/winget-packages.schema.2.0.json",
+    "CreationDate": "2026-12-10T00:50:13.580-00:00",
+    "Sources": [
+        {
+            "Packages": [
+                {
+                    "PackageIdentifier": "Amazon.Games"
+                },
+                {
+                    "PackageIdentifier": "Anthropic.Claude"
+                },
+                {
+                    "PackageIdentifier": "Anthropic.ClaudeCode"
+                },
+                {
+                    "PackageIdentifier": "CPUID.HWMonitor"
+                },
+                {
+                    "PackageIdentifier": "Discord.Discord"
+                },
+                {
+                    "PackageIdentifier": "Docker.DockerDesktop"
+                },
+                {
+                    "PackageIdentifier": "EpicGames.EpicGamesLauncher"
+                },
+                {
+                    "PackageIdentifier": "Git.Git"
+                },
+                {
+                    "PackageIdentifier": "GnuWin32.Make"
+                },
+                {
+                    "PackageIdentifier": "GoLang.Go"
+                },
+                {
+                    "PackageIdentifier": "Google.Chrome"
+                },
+                {
+                    "PackageIdentifier": "Kitware.CMake"
+                },
+                {
+                    "PackageIdentifier": "MHNexus.HxD"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.AppInstaller"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.Azure.CosmosEmulator"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.Azure.DataStudio"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.Azure.FunctionsCoreTools"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.Azure.StorageExplorer"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.AzureCLI"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.CLRTypesSQLServer.2019"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DirectX"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.AspNetCore.7"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.AspNetCore.9"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.AspNetCore.Preview"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.DesktopRuntime.9"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.DesktopRuntime.Preview"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.Framework.DeveloperPack.4.6"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.Native.Runtime"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.Runtime.10"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.Runtime.7"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.Runtime.9"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.Runtime.Preview"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.SDK.10"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.SDK.11"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.SDK.6"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.SDK.7"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.SDK.8"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.SDK.9"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.DotNet.SDK.Preview"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.Edge"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.GameInput"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.OneDrive"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.Outlook"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.SQLServer.OLEDBDriver.18"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.SQLServer.OLEDBDriver.19"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.SQLServerManagementStudio"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.UI.Xaml.2.7"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.UI.Xaml.2.8"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCLibs.14"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCLibs.Desktop.14"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCRedist.2008.x64"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCRedist.2008.x86"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCRedist.2010.x64"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCRedist.2010.x86"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCRedist.2012.x64"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCRedist.2012.x86"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCRedist.2013.x64"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCRedist.2013.x86"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCRedist.2015+.x64"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VCRedist.2015+.x86"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VisualStudio.Community"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VisualStudio.Community.Insiders"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VisualStudioCode"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.VisualStudioCode.Insiders"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WSL"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WebDeploy"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WindowsAppRuntime.1.2"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WindowsAppRuntime.1.3"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WindowsAppRuntime.1.4"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WindowsAppRuntime.1.5"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WindowsAppRuntime.1.6"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WindowsAppRuntime.1.7"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WindowsAppRuntime.1.8"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WindowsAppRuntime.2"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WindowsSDK.10.0.26100"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.WindowsTerminal.Preview"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.XNARedist"
+                },
+                {
+                    "PackageIdentifier": "Microsoft.msodbcsql.17"
+                },
+                {
+                    "PackageIdentifier": "OBSProject.OBSStudio"
+                },
+                {
+                    "PackageIdentifier": "OpenAI.ChatGPT"
+                },
+                {
+                    "PackageIdentifier": "OpenJS.NodeJS.22"
+                },
+                {
+                    "PackageIdentifier": "Oracle.JavaRuntimeEnvironment"
+                },
+                {
+                    "PackageIdentifier": "PortSwigger.BurpSuite.Community"
+                },
+                {
+                    "PackageIdentifier": "RARLab.WinRAR"
+                },
+                {
+                    "PackageIdentifier": "Rustlang.Rustup"
+                },
+                {
+                    "PackageIdentifier": "ShiningLight.OpenSSL.Dev"
+                },
+                {
+                    "PackageIdentifier": "StablyAI.Orca"
+                },
+                {
+                    "PackageIdentifier": "ThePokemonCompany.PokemonTCGLive"
+                },
+                {
+                    "PackageIdentifier": "Ubisoft.Connect"
+                },
+                {
+                    "PackageIdentifier": "Unity.UnityHub"
+                },
+                {
+                    "PackageIdentifier": "VideoLAN.VLC"
+                },
+                {
+                    "PackageIdentifier": "glzr-io.glazewm"
+                },
+                {
+                    "PackageIdentifier": "glzr-io.zebar"
+                },
+                {
+                    "PackageIdentifier": "wez.wezterm"
+                }
+            ],
+            "SourceDetails": {
+                "Argument": "https://cdn.winget.microsoft.com/cache",
+                "Identifier": "Microsoft.Winget.Source_8wekyb3d8bbwe",
+                "Name": "winget",
+                "Type": "Microsoft.PreIndexed.Package"
+            }
+        }
+    ],
+    "WinGetVersion": "1.30.320"
+}

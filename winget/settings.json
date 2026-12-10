@@ -1,0 +1,52 @@
+{
+    "$schema": "https://aka.ms/winget-settings.schema.json",
+    "visual": {
+        "enableSixels": true,
+        "progressBar": "accent"
+    },
+    // "configureBehavior": {"defaultModuleRoot": "%LOCALAPPDATA%/Microsoft/WinGet/Configuration/Modules/"},
+    "experimentalFeatures": {
+        // "directMSI": true,
+        "resume": true,
+        "fonts": true
+    },
+    "interactivity": {
+        "disable": false
+    },
+    "logging": {
+        "level": "verbose",
+        "file": {
+            "ageLimitInDays": 4,
+            "totalSizeLimitInMB": 128,
+            "countLimit": 0,
+            "individualSizeLimitInMB": 16
+        }
+    },
+    "installBehavior": {
+        "preferences": {
+            // "scope": "user",
+            // "locale": [
+            //     "en-US",
+            //     "fr-FR"
+            // ],
+            // "architectures": [
+            //     "x64",
+            //     "arm64"
+            // ],
+            // "portablePackageUserRoot": "C:/Users/FooBar/Packages"
+        }
+    },
+    "uninstallBehavior": {
+        "purgePortablePackage": true
+    },
+    "downloadBehavior": {
+        // "defaultDownloadDirectory": "C:/Users/FooBar/Downloads"
+    },
+    "telemetry": {
+        "disable": true
+    }
+    // "source": {
+    //    "autoUpdateIntervalInMinutes": 5
+    // },
+    // For documentation on these settings, see: https://aka.ms/winget-settings
+}
