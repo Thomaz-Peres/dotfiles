@@ -1,22 +1,5 @@
 Import-Module -Name Terminal-Icons;
 
-# function Update-PowerShell {
-#     # Refactor of CTT_L... kinda
-#     Write-Host "Checking for updates.." -ForegroundColor Green;
-#     $current_version = $PSVersionTable.PSVersion.ToString();
-#     $url = "https://api.github.com/repos/PowerShell/PowerShell/releases/latest";
-#     $release_info = Invoke-RestMethod -Uri $url;
-#     $release_version = $release_info.tag_name.Trim('v');
-#     if ($current_version -lt $release_version) {
-#         Write-Host "PowerShell requires an update. Updating..." -ForegroundColor Yellow;
-#         winget upgrade "Microsoft.PowerShell" --accept-source-agreements --accept-package-agreements;
-#         Write-Host "PowerShell updated! Restart your shell to confirm changes.";
-#     } else {
-#         Write-Host "PowerShell is up to date :)" -ForegroundColor Green;
-#     };
-# };
-# Update-PowerShell
-
 function gs {
     git status;
 };
@@ -45,6 +28,28 @@ function gstp($pop_stash) {
     git stash pop $pop_stash;
 };
 
+function gstd($drop_stash) {
+    git stash drop $drop_stash;
+};
+
+function ss() {
+    scoop status;
+};
+
+function su($app) {
+    scoop update $app;
+};
+
+function sv($app) {
+    scoop checkup $app;
+    scoop virustotal $app;
+};
+
+function scl() {
+    scoop cleanup * -k;
+    # scoop cache rm *;
+};
+
 # surprised this is a valid function name
 function .. {
     # This is useful as fuck
@@ -62,7 +67,7 @@ function which($name) {
 function ff($filename) {
     # Rip from CTT_L
     # TODO:
-    # - make it faster
+    # - make it faster (change to fd)
     Write-Host "Searching for all instances of ${filename}..." -ForegroundColor Yellow
     Get-ChildItem -Recurse -Filter "*${filename}*" -ErrorAction SilentlyContinue | ForEach-Object {
         Write-Output "$($_.Directory)\$($_)"

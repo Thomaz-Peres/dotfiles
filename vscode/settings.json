@@ -5,15 +5,18 @@
         "https://schemastore.azurewebsites.net/": true,
         "https://raw.githubusercontent.com/microsoft/vscode/": true,
         "https://raw.githubusercontent.com/devcontainers/spec/": true,
+        "https://raw.githubusercontent.com/glzr-io/": true,
         "https://www.schemastore.org/": true,
         "https://json.schemastore.org/": true,
         "https://spec.openapis.org/": true,
         "https://json-schema.org/": true,
         "https://developer.microsoft.com/json-schemas/": true,
-        "https://aka.ms/terminal-profiles-schema": true,
+        "https://aka.ms/": true,
     },
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Editor
+    "editor.textMateWebAssembly": true,
+    "editor.experimentalGpuAcceleration": "on",
     "editor.formatOnType": false,
     "editor.tabFocusMode": false,
     "editor.suggest.insertMode": "insert",
@@ -43,6 +46,7 @@
     "editor.tabSize": 4,
     "editor.wordWrap": "on",
     "editor.smoothScrolling": false,
+    "multiDiffEditor.experimental.variant": "cards",
     "editor.tokenColorCustomizations": {
         "[Material Theme Darker High Contrast]": {
             "comments": "#4A4A4A",
@@ -57,15 +61,17 @@
         },
         "textMateRules": [
             {
-                "scope": ["meta.paragraph.markdown", "text.html.markdown"],
+                "scope": [
+                    "meta.paragraph.markdown",
+                    "text.html.markdown"
+                ],
                 "settings": {
                     "foreground": "#dcdcdc"
                 }
             }
         ]
     },
-
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Workbench
     "workbench.colorTheme": "NarutoDark",
     "workbench.experimental.modernUI": true,
@@ -77,7 +83,7 @@
     "workbench.sideBar.location": "right",
     "workbench.editor.showTabs": "multiple",
     "workbench.editor.editorActionsLocation": "hidden",
-    "workbench.iconTheme": "material-icon-theme",
+    "workbench.iconTheme": "vscode-icons",
     "workbench.layoutControl.enabled": false,
     "workbench.notifications.position": "bottom-right",
     "workbench.editor.enablePreview": true,
@@ -87,11 +93,14 @@
         "*.mdx": "vscode.markdown.preview.editor",
         "*.md": "vscode.markdown.preview.editor"
     },
+    "workbench.diffEditorAssociations": {
+        "*.md": "default"
+    },
     "workbench.colorCustomizations": {
         "sideBar.border": "#00000000",
         // "tab.activeBackground": "#332f49",
         "terminal.border": "#000000",
-        "menu.background":"#212121",
+        "menu.background": "#212121",
         "[Material Theme Darker High Contrast]": {
             "editor.background": "#101013",
             "sideBar.background": "#131316",
@@ -120,18 +129,18 @@
             "editorWidget.border": "#80CBC4",
         }
     },
-
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Files
     "files.trimTrailingWhitespace": true,
     "files.insertFinalNewline": true,
     "files.trimFinalNewlines": true,
+    "files.eol": "\n",
     "files.associations": {
         "*.json": "jsonc",
         "*.mdx": "md",
         "**/workflows/*.yml": "azure-pipelines"
     },
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Explorer
     "explorer.fileNesting.enabled": true,
     "explorer.fileNesting.patterns": {
@@ -139,7 +148,7 @@
         "local.settings.json": "*.settings.json"
     },
     "explorer.excludeGitIgnore": false,
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Window
     "window.commandCenter": false,
     "window.menuBarVisibility": "toggle",
@@ -150,8 +159,7 @@
     "window.newWindowProfile": "Default",
     "window.newWindowDimensions": "inherit",
     "window.openFilesInNewWindow": "off",
-
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Search
     "search.exclude": {
         "**/node_modules/**": true,
@@ -165,22 +173,20 @@
     "diffEditor.ignoreTrimWhitespace": false,
     "diffEditor.renderSideBySide": true,
     "diffEditor.experimental.useTrueInlineView": true,
-
-
+    // ----------------------------------------------------------------------------------------------------------------
     // WSL
     "remote.WSL.downloadInBackground": true,
     "security.allowedUNCHosts": [
         "wsl.localhost",
         "wsl$"
     ],
-
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Terminal
     // "terminal.integrated.defaultProfile.windows": "Arch (WSL)",
     "terminal.integrated.fontFamily": "FiraCode Nerd Font",
     "terminal.integrated.profiles.windows": {
         "pwsh": {
-            "path": "{{USER}}\\scoop\\apps\\pwsh\\current\\pwsh.exe",
+            "path": "${USERPROFILE}\\scoop\\apps\\pwsh\\current\\pwsh.exe",
             "args": [],
             "icon": "terminal"
         },
@@ -188,11 +194,13 @@
     "terminal.integrated.profiles.linux": {
         "arch": {
             "path": "C:\\Windows\\system32\\wsl.exe",
-            "args": ["-d Arch"],
+            "args": [
+                "-d Arch"
+            ],
             "icon": "terminal"
         }
     },
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Custom stylesheet, support native nest selectors
     "custom-ui-style.electron": {
         // Frameless window (no title bar, no MacOS traffic light buttons)
@@ -207,7 +215,6 @@
         //  - "Setting this property to false will prevent the window from being fullscreenable"
         "roundedCorners": false,
     },
-
     "custom-ui-style.stylesheet": {
         ".monaco.editor .scroll-decoration": "box-shadow: 0px 0px 20px rgba(0, 0, 0, .75) !important; top: -6px !important; transition: 0.2s padding !important;",
         // ".monaco-hover": "box-shadow: 0px 8px 32px rgba(0, 0, 0, .45) !important; padding: 10px !important; border-radius; 25px !important; border: none !important;", // Unfortunately, this is not working correctly.
@@ -217,14 +224,14 @@
         ".monaco-list-row:hover": "background: rgba(0, 0, 0, .2) !important;",
         ".monaco-inputbox input::placeholder": "color: rgba(255, 255, 255, .3) !important;",
         ".slider": "position: absolute !important; right: 2px !important; width: 2px !important; left: auto !important;",
-        ".quick-input-widget .monaco-list-row:hover" : "background: rgba(0, 0, 0, 0.2) !important;",
+        ".quick-input-widget .monaco-list-row:hover": "background: rgba(0, 0, 0, 0.2) !important;",
         // ".composite.has-composite-bar.header-or-footer.header": "padding-left: 4px",
         // ".monaco-workbench .part": "height: 100% !important",
         // ".title-label": "display: none !important",
         // ".title-actions": "display: none !important",
         ".monaco-workbench .part.sidebar .title-actions .actions-container": "justify-content: space-evenly !important"
     },
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Files config
     "[json]": {
         "editor.defaultFormatter": "vscode.json-language-features",
@@ -243,28 +250,44 @@
         },
         "editor.autoIndent": "full"
     },
-
     // ----------------------------------------------------------------------------------------------------------------
-
+    // Markdown config
+    // Improves the rendered preview pane
+    "markdown.preview.fontFamily": "FiraCode Nerd Font, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "markdown.preview.fontSize": 13,
+    "markdown.preview.lineHeight": 1.7,
+    // Makes the raw text editor look like a clean writing app
+    "[markdown]": {
+        "editor.fontFamily": "FiraCode Nerd Font, -apple-system, BlinkMacSystemFont, sans-serif",
+        "editor.fontSize": 13,
+        "editor.lineHeight": 27,
+        "editor.wordWrap": "bounded",
+        "editor.wordWrapColumn": 85,
+        "editor.minimap.enabled": false,
+        "editor.lineNumbers": "off",
+        "editor.renderWhitespace": "none"
+    },
+    // ----------------------------------------------------------------------------------------------------------------
     // Extensions - Some extensions normally I active just when I will use
     "extensions.autoUpdate": "off",
     "extensions.ignoreRecommendations": true,
-
-
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1
+    },
+    // ----------------------------------------------------------------------------------------------------------------
     // Dotnet - csharp
     // "omnisharp.sdkVersion": "10.0.403",
     // "omnisharp.sdkPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403",
-    "dotnet.server.useOmnisharp": false,
+    // "dotnet.server.useOmnisharp": false,
     "dotnet.backgroundAnalysis.analyzerDiagnosticsScope": "openFiles",
     "dotnet.backgroundAnalysis.compilerDiagnosticsScope": "openFiles",
     // "csharp.maxProjectFileCountForDiagnosticAnalysis": 1000,
-    "csharp.suppressDotnetRestoreNotification": true,
-
+    // "csharp.suppressDotnetRestoreNotification": true,
     "csharp.inlayHints.enableInlayHintsForImplicitObjectCreation": true,
     "csharp.inlayHints.enableInlayHintsForLambdaParameterTypes": true,
     "csharp.inlayHints.enableInlayHintsForImplicitVariableTypes": true,
     "dotnet.inlayHints.enableInlayHintsForParameters": true,
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Git
     "git.openRepositoryInParentFolders": "never",
     "git.autofetch": false,
@@ -272,32 +295,35 @@
         "suppressGitMissingWarning": true,
         "suppressLineUncommittedWarning": true
     },
-
+    "git.suggestSmartCommit": false,
+    "git.blame.statusBarItem.enabled": true,
+    "git.detectWorktrees": true,
+    // ----------------------------------------------------------------------------------------------------------------
     // Terraform
     "terraform.languageServer.enable": true,
     "azureTerraform.survey": {
         "surveyPromptDate": "2026-12-18T17:45:10.839Z",
         "surveyPromptIgnoredCount": 6
     },
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Kubernetes - I don't remember when I use it
     "vs-kubernetes": {
-        "vscode-kubernetes.helm-path.windows": "{{USER}}\\.vs-kubernetes\\tools\\helm\\windows-amd64\\helm.exe",
-        "vscode-kubernetes.minikube-path.windows": "{{USER}}\\.vs-kubernetes\\tools\\minikube\\windows-amd64\\minikube.exe"
+        "vscode-kubernetes.helm-path.windows": "${USERPROFILE}\\.vs-kubernetes\\tools\\helm\\windows-amd64\\helm.exe",
+        "vscode-kubernetes.minikube-path.windows": "${USERPROFILE}\\.vs-kubernetes\\tools\\minikube\\windows-amd64\\minikube.exe"
     },
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Rust
     "rust-analyzer.runnables.extraEnv": [],
-
+    // ----------------------------------------------------------------------------------------------------------------
     // Material icon theme
     "material-icon-theme.folders.theme": "specific",
     "material-icon-theme.folders.color": "#a66b2d",
     "material-icon-theme.saturation": 1,
     "material-icon-theme.hidesExplorerArrows": true,
-
+    // ----------------------------------------------------------------------------------------------------------------
     // TODO highlight
     "todohighlight.isEnable": true,
-
+    // ----------------------------------------------------------------------------------------------------------------
     // ESlint
     "eslint.autoFixOnSave": true,
     "eslint.validate": [
@@ -312,13 +338,24 @@
             "autoFix": true
         }
     ],
-
-    // AIs
+    // ------------------------------------------------------------ AIs ------------------------------------------------------------
+    // ------------ CLAUDE ------------
     "claudeCode.attachOpenFile": false,
-    "claudeCode.lockEditorGroups": false,
     "claudeCode.preferredLocation": "panel",
     "claudeCode.hideOnboarding": true,
-
+    "claudeCode.focusView": true,
+    "claudeCode.environmentVariables": [
+        {
+            "name": "CLAUDE_CONFIG_DIR",
+            "value": "${USERPROFILE}\\.claude-trinca2"
+        }
+    ],
+    "claudeCode.newLook": true,
+    "claudeCode.transcriptWidth": "medium",
+    "claudeCode.lockEditorGroups": false,
+    "claudeCode.enableNewConversationShortcut": true,
+    // ------------ Antigravity ------------
+    // ------------ Copilot ------------
     "github.copilot.enable": {
         // "*": false,
         "plaintext": false,
@@ -326,33 +363,21 @@
         "scminput": false
     },
     "chat.disableAIFeatures": false,
-
+    "chat.persistentProgressVerbosity": "compact",
+    "chat.agentHost.remoteConnections": "devTunnel",
+    // ----------------------------------------------------------------------------------------------------------------
     // Remote - SSH
-    "remote.SSH.configFile": "{{USER}}\\.ssh\\config\\server-hosts",
+    "remote.SSH.configFile": "${USERPROFILE}\\.ssh\\config\\server-hosts",
     "remote.SSH.remotePlatform": {
         "docker-services": "linux"
     },
     "remote.autoForwardPortsSource": "hybrid",
-
     // ----------------------------------------------------------------------------------------------------------------
-
     "redhat.telemetry.enabled": false,
     "debug.allowBreakpointsEverywhere": true,
     "security.workspace.trust.untrustedFiles": "open",
-    "git.suggestSmartCommit": false,
-    "extensions.experimental.affinity": {
-        "asvetliakov.vscode-neovim": 1
-    },
-    "git.blame.statusBarItem.enabled": true,
     "js/ts.contentMappers.enabled": true,
     "js/ts.experimental.useTsgo": true,
-    "files.eol": "\n",
-    "workbench.diffEditorAssociations": {
-        "*.md": "default"
-    },
-    "claudeCode.focusView": false,
-    "chat.persistentProgressVerbosity": "compact",
-    "chat.agentHost.remoteConnections": "githubEnvironment"
     // "security.workspace.trust.untrustedFiles": "open",
     // CTRL + SHIFT + . to activate/desactivate breadcrumbs
 }

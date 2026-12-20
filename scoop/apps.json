@@ -3,20 +3,20 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-09T21:50:32-03:00",
-            "Manifests": 1742
+            "Updated": "2026-12-20T13:39:49-03:00",
+            "Manifests": 1763
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-09T21:49:28-03:00",
-            "Manifests": 2482
+            "Updated": "2026-12-20T14:33:30-03:00",
+            "Manifests": 2484
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-09T17:40:37-03:00",
-            "Manifests": 651
+            "Updated": "2026-12-20T14:02:32-03:00",
+            "Manifests": 650
         },
         {
             "Name": "nerd-fonts",
@@ -35,9 +35,16 @@
         },
         {
             "Name": "antigravity",
-            "Version": "2.39.0",
+            "Version": "2.42.0",
             "Source": "extras",
-            "Updated": "2026-12-09T20:33:49.7025236-03:00",
+            "Updated": "2026-12-20T14:51:49.0772026-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "antigravity-cli",
+            "Version": "1.6.1",
+            "Source": "main",
+            "Updated": "2026-12-20T14:52:03.5266725-03:00",
             "Info": ""
         },
         {
@@ -55,10 +62,24 @@
             "Info": ""
         },
         {
-            "Name": "codex",
-            "Version": "0.175.0",
+            "Name": "claude",
+            "Version": "19.39161.4",
+            "Source": "extras",
+            "Updated": "2026-12-20T14:52:11.4268273-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "claude-code",
+            "Version": "2.1.353",
             "Source": "main",
-            "Updated": "2026-12-09T20:33:55.6227459-03:00",
+            "Updated": "2026-12-20T14:52:23.9012137-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "codex",
+            "Version": "0.179.0",
+            "Source": "main",
+            "Updated": "2026-12-17T23:35:42.7431629-03:00",
             "Info": ""
         },
         {
@@ -70,9 +91,9 @@
         },
         {
             "Name": "fastfetch",
-            "Version": "2.72.0",
+            "Version": "2.73.1",
             "Source": "main",
-            "Updated": "2026-11-28T17:33:18.3590648-03:00",
+            "Updated": "2026-12-20T14:52:24.7434042-03:00",
             "Info": ""
         },
         {
@@ -105,9 +126,9 @@
         },
         {
             "Name": "fzf",
-            "Version": "0.75.0",
+            "Version": "0.76.0",
             "Source": "main",
-            "Updated": "2026-11-11T11:19:05.3031778-03:00",
+            "Updated": "2026-12-14T16:31:51.1630241-03:00",
             "Info": ""
         },
         {
@@ -118,10 +139,24 @@
             "Info": ""
         },
         {
+            "Name": "glazewm",
+            "Version": "3.10.1",
+            "Source": "extras",
+            "Updated": "2026-12-19T18:02:56.2337818-03:00",
+            "Info": ""
+        },
+        {
             "Name": "go",
             "Version": "1.27.5",
             "Source": "main",
             "Updated": "2026-12-09T20:34:27.2406592-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "herdr",
+            "Version": "0.9.5",
+            "Source": "main",
+            "Updated": "2026-12-19T19:44:30.3602521-03:00",
             "Info": ""
         },
         {
@@ -140,16 +175,23 @@
         },
         {
             "Name": "kubectl",
-            "Version": "1.37.4",
+            "Version": "1.38.0",
             "Source": "main",
-            "Updated": "2026-12-09T20:34:34.6348453-03:00",
+            "Updated": "2026-12-16T19:07:44.8964191-03:00",
             "Info": ""
         },
         {
             "Name": "lens",
-            "Version": "2026.11.261430-latest",
+            "Version": "2026.12.180832-latest",
             "Source": "extras",
-            "Updated": "2026-12-07T21:54:36.0253053-03:00",
+            "Updated": "2026-12-20T14:52:36.4914352-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "lessmsi",
+            "Version": "2.12.14",
+            "Source": "main",
+            "Updated": "2026-12-19T18:02:28.0090198-03:00",
             "Info": ""
         },
         {
@@ -168,9 +210,9 @@
         },
         {
             "Name": "notion",
-            "Version": "7.46.1",
+            "Version": "7.48.0",
             "Source": "extras",
-            "Updated": "2026-12-07T22:14:50.9752858-03:00",
+            "Updated": "2026-12-15T19:21:23.9425868-03:00",
             "Info": ""
         },
         {
@@ -189,9 +231,9 @@
         },
         {
             "Name": "opencode2",
-            "Version": "2.5.0",
+            "Version": "2.6.6",
             "Source": "versions",
-            "Updated": "2026-12-09T20:34:43.0763855-03:00",
+            "Updated": "2026-12-20T14:52:39.9057266-03:00",
             "Info": ""
         },
         {
@@ -203,9 +245,9 @@
         },
         {
             "Name": "pnpm",
-            "Version": "12.28.0",
+            "Version": "12.30.1",
             "Source": "main",
-            "Updated": "2026-12-07T22:15:45.1550035-03:00",
+            "Updated": "2026-12-17T23:35:49.2446968-03:00",
             "Info": ""
         },
         {
@@ -230,6 +272,13 @@
             "Info": ""
         },
         {
+            "Name": "rtk",
+            "Version": "1.4.0",
+            "Source": "main",
+            "Updated": "2026-12-16T19:07:45.961711-03:00",
+            "Info": ""
+        },
+        {
             "Name": "scoop-search",
             "Version": "2.1.0",
             "Source": "main",
@@ -245,9 +294,9 @@
         },
         {
             "Name": "t3code",
-            "Version": "0.1.15",
+            "Version": "0.1.17",
             "Source": "extras",
-            "Updated": "2026-12-09T20:34:52.4635941-03:00",
+            "Updated": "2026-12-20T14:52:50.060834-03:00",
             "Info": ""
         },
         {
@@ -286,10 +335,24 @@
             "Info": ""
         },
         {
-            "Name": "zed",
-            "Version": "1.32.0",
+            "Name": "wiztree",
+            "Version": "4.35",
             "Source": "extras",
-            "Updated": "2026-12-09T20:35:03.5732573-03:00",
+            "Updated": "2026-12-17T12:46:31.079273-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "zebar",
+            "Version": "3.3.1",
+            "Source": "extras",
+            "Updated": "2026-12-19T18:02:29.3603767-03:00",
+            "Info": ""
+        },
+        {
+            "Name": "zed",
+            "Version": "1.33.0",
+            "Source": "extras",
+            "Updated": "2026-12-16T19:07:55.314724-03:00",
             "Info": ""
         },
         {
