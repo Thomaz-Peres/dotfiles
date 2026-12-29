@@ -82,14 +82,23 @@ function ss() {
     scoop status;
 };
 
-function su($app) {
+function syu($app) {
     <#
     .SYNOPSIS
     Atualiza um app do Scoop; sem informar, atualiza o proprio Scoop.
     .PARAMETER app
     App a atualizar. Opcional: sem ele, so o Scoop e atualizado.
     #>
-    scoop update $app;
+    if ($null -eq $app)
+    {
+        scoop update $app;
+        winget update;
+    } elseif ($app -eq '*')
+    {
+        scoop update $app;
+        winget update --all;
+    }
+
 };
 
 function sv($app) {
@@ -131,22 +140,6 @@ function cdev($location) {
     #>
     Set-Location "E:\Dev\${location}"
 }
-
-function ff($filename) {
-    <#
-    .SYNOPSIS
-    Busca arquivos pelo nome recursivamente no diretorio atual.
-    .PARAMETER filename
-    Trecho do nome do arquivo.
-    #>
-    # Rip from CTT_L
-    # TODO:
-    # - make it faster (change to fd)
-    Write-Host "Searching for all instances of ${filename}..." -ForegroundColor Yellow
-    Get-ChildItem -Recurse -Filter "*${filename}*" -ErrorAction SilentlyContinue | ForEach-Object {
-        Write-Output "$($_.Directory)\$($_)"
-    }
-};
 
 function rld {
     <#

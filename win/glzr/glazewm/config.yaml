@@ -41,7 +41,7 @@ general:
 
 gaps:
   # Whether to scale the gaps with the DPI of the monitor.
-  scale_with_dpi: true
+  scale_with_dpi: false
 
   # Gap between adjacent windows.
   inner_gap: '5px'
@@ -169,7 +169,7 @@ workspaces:
 
 window_rules:
   - commands: ['ignore']
-    match_process_name: "vivaldi"
+    # match_process_name: "vivaldi"
     match:
       # Ignores any Zebar windows.
       - window_process: { equals: 'zebar' }
@@ -188,7 +188,7 @@ window_rules:
 
   - commands: [ "set-floating" ]
     match:
-      - window_process: { equals: 'SummonersWar' }
+      # - window_process: { equals: 'SummonersWar' }
       - window_process: { equals: 'devenv' }
       - window_title:   { equals: 'Notas Autoadesivas' }
       - window_title:   { equals: 'Task Manager' }
